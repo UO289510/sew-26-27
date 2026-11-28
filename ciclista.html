@@ -1,0 +1,153 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Daniel López Fernández" />
+    <meta name="description" content="Documento Ciclista del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico">
+    <script src="js/menu.js" defer> </script>
+    <script src="js/buscador.js" defer> </script>
+</head>
+
+<body>
+   <!-- contenido de ciclista.html  -->
+    <header>
+        <h1><a href="index.html">La Vuelta 2026</a></h1>        
+        <button type="button" aria-label="Abrir menu de navegación" aria-expanded="false">≡</button>
+        <nav>
+            <a href="index.html" title="Inicio">Inicio</a>
+            <a href="ciclista.html" aria-current="page" title="Ciclista">Ciclista</a>
+            <a href="equipo.html" title="Equipo">Equipo</a>
+            <a href="etapa.html" title="Etapa">Etapa</a>
+            <a href="meteorologia.html" title="Meteorologia">Meteorologia</a>
+            <a href="clasificaciones.html" title="Clasificaciones">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos">Juegos</a>
+            <a href="ayuda.html" title="Ayuda">Ayuda</a>
+        </nav>
+
+    </header>
+    
+    <search aria-label="Buscador">
+        <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
+        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+    </search>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html"> Inicio </a></li>
+            <li> >> </li>
+            <li> Ciclista </li>
+        </ol>
+    </nav>
+
+    <main>
+
+        <h2>Rémy Rochas</h2>
+    
+        <section>
+            <h3>Datos personales</h3>
+    
+            <ul>
+                <li>Nombre completo: Rémy Rochas</li>
+                <li>Fecha de nacimiento: 18 de mayo de 1996</li>
+                <li>Pais de nacimiento: Francia</li>
+                <li>Equipo: Groupama-FDJ United</li>
+                <li>Dorsal: 97</li>
+            </ul>
+    
+            <picture>
+                <source media="(max-width:768px)" srcset="multimedia/ciclista_168x255.png" height="255" width="168">
+                <source media="(max-width:1024px)" srcset="multimedia/ciclista_234x355.png" height="355" width="234">
+                <img src="multimedia/ciclista_300x455.png" alt="Rémy Rochas" height="455" width="300">
+            </picture>
+    
+        </section>
+    
+        <section>
+            <h3>Datos equipos</h3>
+    
+            <ol>
+                <li>Groupama-FDJ</li>
+                <li>Cofidis</li>
+                <li>Delko</li>
+                <li>Delko Marseille Provence KTM</li>
+                <li>AG2R La Mondiale</li>
+            </ol>
+            
+        </section>
+    
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <caption>Resultados del ciclista en la temporada 2025</caption>
+                <thead>
+                    <tr>
+                        <th id="dato" scope="col">Nombre del Dato</th>
+                        <th id="resultado" scope="col">Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td headers="dato">Carreras totales</td>
+                        <td headers="resultado">21</td>
+                    </tr>
+                    <tr>
+                        <td headers="dato">Victorias de etapa</td>
+                        <td headers="resultado">0</td>
+                    </tr>
+                    <tr>
+                        <td headers="dato">Victorias de clasificación general</td>
+                        <td headers="resultado">0</td>
+                    </tr>
+                    <tr>
+                        <td headers="dato">Podios</td>
+                        <td headers="resultado">0</td>
+                    </tr>
+                    <tr>
+                        <td headers="dato">Maillots especiales</td>
+                        <td headers="resultado">0</td>
+                    </tr>
+                    <tr>
+                        <td headers="dato">Resultado Giro de Italia</td>
+                        <td headers="resultado">Puesto 39</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    
+        <section>
+            <h3>Multimedia</h3>
+    
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/GFC/groupama-fdj-united">Groupama-FDJ United</a> en la Vuelta Ciclista a España 2026 </p>
+            
+
+            <video controls poster="multimedia/poster.png">
+                <source src="multimedia/presentacion_equipo.mp4" type='video/mp4'>
+                <source src="multimedia/presentacion_equipo.webm" type='video/webm'>
+            </video>
+            
+            <audio controls>
+                <source src="multimedia/audio.mp3" type="audio/mpeg">
+                <source src="multimedia/audio.wav" type="audio/wav">
+            </audio>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Daniel López Fernández</p>
+        <address><a href="mailto:UO289510@uniovi.es">UO289510@uniovi.es</a></address>
+    </footer>
+
+</body>
+</html>

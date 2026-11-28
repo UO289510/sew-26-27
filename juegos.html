@@ -1,0 +1,213 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Daniel López Fernández" />
+    <meta name="description" content="Documento Juegos del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico">
+    <script src="js/formulario.js" defer></script>
+    <script src="js/menu.js" defer> </script>
+    <script src="js/buscador.js" defer> </script>
+</head>
+
+<body>
+   <!-- contenido de juegos.html  -->
+    <header>
+        <h1><a href="index.html">La Vuelta 2026</a></h1>        
+        <button type="button" aria-label="Abrir menu de navegación" aria-expanded="false">≡</button>
+        <nav>
+            <a href="index.html" title="Inicio">Inicio</a>
+            <a href="ciclista.html" title="Ciclista">Ciclista</a>
+            <a href="equipo.html" title="Equipo">Equipo</a>
+            <a href="etapa.html" title="Etapa">Etapa</a>
+            <a href="meteorologia.html" title="Meteorologia">Meteorologia</a>
+            <a href="clasificaciones.html" title="Clasificaciones">Clasificaciones</a>
+            <a href="juegos.html" aria-current="page" title="Juegos">Juegos</a>
+            <a href="ayuda.html" title="Ayuda">Ayuda</a>
+        </nav>
+
+    </header>
+    
+    <search aria-label="Buscador">
+        <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
+        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+    </search>
+
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html"> Inicio </a></li>
+            <li> >> </li>
+            <li> Juegos </li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Juegos</h2>
+
+        <section>
+            <h3>¿Conoces la etapa?</h3>
+            
+            <p>
+                A continuación, te presentamos un cuestionario de 10 preguntas
+                para poner a prueba tus conocimientos sobre la etapa.
+            </p>
+
+            <form>
+            <fieldset>
+                <legend>Etapa 5: Falset - Roquetes</legend>
+
+                <p>
+                    <label for="numeroEtapa">Número de la etapa</label>
+                    <input type="number" name="numeroEtapa" id="numeroEtapa" min="1" max="21" />
+                </p>
+
+                <p>
+                    <label for="fechaEtapa">Fecha de la etapa</label>
+                    <input type="date" name="fechaEtapa" id="fechaEtapa" min="2026-08-22" max="2026-09-13" />
+                </p>
+
+                <p>
+                    <label for="salidaEtapa">Lugar de salida de la etapa</label>
+                    <select name="salidaEtapa" id="salidaEtapa">
+                        <option value="" selected="selected" disabled="disabled">Seleccione una opción</option>
+                        <option>Alcaraz</option>
+                        <option>Alcossebre</option>
+                        <option>Almuñécar</option>
+                        <option>Andorra la Vella</option>
+                        <option>Cartagena</option>
+                        <option>Cortegana</option>
+                        <option>Dos Hermanas</option>
+                        <option>El Puerto de Santa María</option>
+                        <option>Falset</option>
+                        <option>Granada</option>
+                        <option>Gruissan</option>
+                        <option>Jaén</option>
+                        <option>La Calahorra</option>
+                        <option>La Vila Joiosa</option>
+                        <option>Monaco</option>
+                        <option>Palma del Río</option>
+                        <option>Puçol</option>
+                        <option>Vall d'Alba</option>
+                        <option>Vélez-Málaga</option>
+                        <option>Vera</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="llegadaEtapa">Lugar de llegada de la etapa</label>
+                    <select name="llegadaEtapa" id="llegadaEtapa">
+                        <option value="" selected="selected" disabled="disabled">Seleccione una opción</option>
+                        <option>Alto de Aitana</option>
+                        <option>Andorra la Vella</option>
+                        <option>Aramón Valdelinares</option>
+                        <option>Calar Alto</option>
+                        <option>Castelló</option>
+                        <option>Collado del Alguacil</option>
+                        <option>Córdoba</option>
+                        <option>Elche de la Sierra</option>
+                        <option>Font Romeu</option>
+                        <option>Granada</option>
+                        <option>Jerez de la Frontera</option>
+                        <option>La Rábida</option>
+                        <option>Loja</option>
+                        <option>Lorca</option>
+                        <option>Manosque</option>
+                        <option>Monaco</option>
+                        <option>Peñas Blancas</option>
+                        <option>Roquetes</option>
+                        <option>Sevilla</option>
+                        <option>Sierra de la Pandera</option>
+                        <option>Xeraco</option>
+                    </select>
+                </p>
+
+                <p>
+                    Tipo de la etapa
+                    <fieldset>
+
+                        <label for="tipoLlana">Llana</label>
+                        <input type="radio" name="tipoEtapa" id="tipoLlana" value="llana"/>
+                        
+                        <label for="tipoMediaMontana">Media montaña</label>
+                        <input type="radio" name="tipoEtapa" id="tipoMediaMontana" value="mediaMontana"/>
+                        
+                        <label for="tipoMontana">Montaña</label>
+                        <input type="radio" name="tipoEtapa" id="tipoMontana" value="montana"/>
+                        
+                        <label for="tipoCRI">Contrarreloj individual</label>
+                        <input type="radio" name="tipoEtapa" id="tipoCRI" value="cri"/>
+                        
+                        <label for="tipoCRE">Contrarreloj por equipos</label>
+                        <input type="radio" name="tipoEtapa" id="tipoCRE" value="cre"/>
+                    </fieldset>
+                </p>
+
+                <p>
+                    Hitos presentes en la etapa
+                    <label for="hitoPuerto">Puerto de montaña</label>
+                    <input type="checkbox" name="hitoPuerto" id="hitoPuerto" />
+                    
+                    <label for="hitoPuertoEspecial">Puerto categoría especial</label>
+                    <input type="checkbox" name="hitoPuertoEspecial" id="hitoPuertoEspecial" />
+                    
+                    <label for="hitoSprintIntermedio">Sprint intermedio</label>
+                    <input type="checkbox" name="hitoSprintIntermedio" id="hitoSprintIntermedio" />
+                    
+                    <label for="hitoSprintBonificado">Sprint bonificado</label>
+                    <input type="checkbox" name="hitoSprintBonificado" id="hitoSprintBonificado" />
+                    
+                    <label for="hitoNinguno">Sin hitos</label>
+                    <input type="checkbox" name="hitoNinguno" id="hitoNinguno" />
+                </p>
+
+                <p>
+                    <label for="durezaEtapa">Dureza de la etapa</label>
+                    <input type="range" name="durezaEtapa" id="durezaEtapa" min="1" max="10" />
+                </p>
+
+                <p>
+                    <label for="longitudEtapa">Longitud de la etapa (km)</label>
+                    <input type="number" name="longitudEtapa" id="longitudEtapa" />
+                </p>
+
+                <p>
+                    <label for="desnivelEtapa">Desnivel acumulado de la etapa</label>
+                    <input type="number" name="desnivelEtapa" id="desnivelEtapa" />
+                </p>
+
+                <p>
+                    <label for="descripcionEtapa">Descripción breve de la etapa</label>
+                    <textarea name="descripcionEtapa" id="descripcionEtapa"></textarea>
+                </p>
+
+                <p>
+                    <label for="nombreParticipante">Nombre del participante</label>
+                    <input type="text" name="nombreParticipante" id="nombreParticipante" />
+                </p>
+
+                <button type="submit">Enviar</button>
+            </fieldset>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Daniel López Fernández</p>
+        <address><a href="mailto:UO289510@uniovi.es">UO289510@uniovi.es</a></address>
+    </footer>
+
+</body>
+</html>

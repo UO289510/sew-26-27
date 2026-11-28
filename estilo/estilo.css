@@ -1,0 +1,138 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Daniel López Fdez*/
+/*  Correo electrónico (uniovi):UO289510 */
+/*  Grupo de laboratorio: L&             */
+/* ***************************************/
+
+/* Especificidad: 010 */
+:root {
+    --color-principal: #31241F;
+    --color-secundario: #F5AB00;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Especificidad: 001*/
+body {
+    font-family: "Trebuchet MS, Century Gothic", sans-serif;
+    background-color:var(--color-blanco);
+    color:var(--color-negro);
+}
+
+/* Gama cromática
+    
+    Color principal (#31241F)
+        - Contraste de 7.63:1 con color secundario
+        - Contraste de 14.97:1 con color blanco
+
+    Color secundario (#F5AB00)
+        - Contraste de 7.63:1 con color primario
+        - Contraste de 10.7:1 con color negro
+
+    Color blanco (#FFFFFF)
+    Color negro (#000000)
+*/
+
+/* Especificidad: 001 */
+header {
+    background-color:var(--color-principal);
+    color:var(--color-secundario);
+}
+
+/* Especificidad: 001 */
+footer {
+    background-color:var(--color-principal);
+    color:var(--color-secundario);
+}
+
+/* Especificidad: 001 */
+h1 {
+    color:var(--color-secundario);
+    /* ADVERTENCIA: background-color se hereda de body --color-blanco*/
+}
+
+/* Especificidad: 001,001,001,001,001 */
+h2,h3,h4,h5,h6 {
+    color:var(--color-principal);
+    /* ADVERTENCIA: background-color se hereda de body --color-blanco*/
+}
+
+/* Especificidad: 001 */
+a {
+    text-decoration:none;
+}
+
+/* Especificidad: 012,012,012*/
+header nav a:visited,
+footer a:visited,
+h1 a:visited {
+    color:var(--color-blanco);
+}
+
+/* Especificidad: 013 */
+header nav a[aria-current="page"] {
+    color:var(--color-secundario);
+}
+
+/* Especificdad: 012,012 */
+header a:link,
+footer a:link
+{
+    color:var(--color-blanco);
+    /* ADVERTENCIA: background-color se hereda de header y footer --color-principal */
+} 
+
+/* Especificidad: 003 */
+header+nav>ol {
+    font-size:small;
+    list-style:none;
+}
+
+/* Especificidad: 004 */
+header+nav>ol>li {
+    display: inline;
+}
+
+/* Especificidad: 014 */
+header+nav>ol li:last-child {
+    font-weight: bold;
+}
+
+/* Especificidad: 014 */
+section:has(picture) ul li:first-child {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Especificidad: 014 */
+section:has(picture) ul li:nth-child(3) {
+    font-size: 1.5em;
+}
+
+/* Especificidad: 014 */
+section:has(picture) ul li:last-child {
+    font-weight:bold;
+}
+
+/* Especificidad: 002 */
+section table {
+    border-collapse: collapse;
+}
+
+/* Especificidad: 003,003 */
+section table th,
+section table td {
+    border: 0.1em solid;
+    padding: 0.5em;
+}
+
+/* Especificidad: 001 */
+mark {
+    background-color: var(--color-secundario);
+    color: var(--color-negro);
+}

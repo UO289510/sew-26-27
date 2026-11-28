@@ -1,0 +1,186 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Daniel López Fdez*/
+/*  Correo electrónico (uniovi): UO289510*/
+/*  Grupo de laboratorio: L6             */
+/* ***************************************/
+
+/* Especificidad: 001 */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "buscador"
+        "migas"
+        "contenido"
+        "pie";
+    grid-template-rows: auto auto auto 1fr auto;
+}
+
+/* Especificidad: 002 */
+body header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Especificidad: 003 */
+body > header + nav {
+    grid-area: migas;
+}
+
+/* Especificidad: 002 */
+body main {
+    grid-area: contenido;
+}
+
+/* Especificidad: 002 */
+body footer {
+    grid-area: pie;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Especificidad: 002 */
+section:has(picture) {
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 003 */
+section:has(picture) h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 003 */
+section:has(picture) picture {
+    order: 1;
+}
+
+/* Especificidad: 003 */
+section:has(picture) ul {
+    order: 2;
+    list-style: none;
+}
+
+/* Especificidad: 002 */
+section:has(video) {
+    display:flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Especificidad: 002 */
+section:has(article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+
+}
+
+/* Especificidad: 003 */
+section:has(article) h3 {
+    grid-column: 1 / -1;
+}
+
+/* Especificidad: 002 */
+header > button {
+    display:none;
+}
+
+/* Especificidad: 001 */
+search {
+    grid-area:buscador;
+    justify-self: end;
+    padding: 0.3em;
+    margin: 0.5em 1em;
+    border: 0.1em solid var(--color-negro);
+}
+
+/* Especificidad: 002, 002 */
+section img,
+section video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Especificidad: 002 */
+main > div {
+    height: 30em;
+}
+
+@media (max-width: 1024px) {
+
+    /* Especificidad: 002 */
+    header > button {
+        display: block;
+        margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 002 */
+    header > nav {
+        align-self: stretch;
+        display: none;
+    }
+
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    /*Especificidad: 002*/
+    section:has(article) {
+        grid-template-columns: repeat(2, 1fr); 
+        /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /*Especificidad: 001*/
+    header {
+        flex-direction: column;
+    }
+
+    /*Especificidad: 002*/
+    header > nav {
+        align-self: stretch;
+    }
+
+    /*Especificidad: 003*/
+    header nav ul {
+        display: flex;
+    }
+
+    /*Especificidad: 003*/
+    header nav li {
+        flex: 1;
+    }
+
+    /*Especificidad: 003*/
+    body > header + nav {
+        display: none;
+    }
+
+    /*Especificidad: 001,001*/
+    video, 
+    audio {
+        max-width: 100%;
+    }
+
+    /* Especificidad: 003 */
+    article h2 + img {
+        width: 100%;
+    }
+}
