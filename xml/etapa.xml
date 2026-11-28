@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+
+<etapa>
+    <infoEtapa>
+        <nombre>Falset. Costa Daurada a Roquetes. Terres de L'Ebre</nombre>
+        <numero>5</numero>
+        <longitud unidad="km">173.3</longitud>
+        <fecha>2026/08/26</fecha>
+        <tiempoGanador>03:47:02</tiempoGanador>
+        <velocidadMedia unidad="km/h">45,825</velocidadMedia>
+        <desnivel unidad="m">1689</desnivel>
+        <origen>Falset</origen>
+        <destino>Roquetes</destino>
+        <tipoEtapa valor="montana"/>
+    </infoEtapa>
+
+    <resultados>
+ 
+        <clasificacionEtapa>
+            <primero>
+                <nombre>James Matthew Brennan</nombre>
+            </primero>
+            <segundo>
+                <nombre>Jordi Meeus</nombre>
+                <diferencia>+00:00</diferencia>
+            </segundo>
+            <tercero>
+                <nombre>Vincenzo Albanese</nombre>
+                <diferencia>+00:00</diferencia>
+            </tercero>
+        </clasificacionEtapa>
+ 
+        <clasificacionGeneral>
+            <primero>
+                <nombre>Tadej Pogacar</nombre>
+            </primero>
+            <segundo>
+                <nombre>Primoz Roglic</nombre>
+                <diferencia>+03:21</diferencia>
+            </segundo>
+            <tercero>
+                <nombre>Enric Mas</nombre>
+                <diferencia>+03:32</diferencia>
+            </tercero>
+        </clasificacionGeneral>
+ 
+        <clasificacionEquipos>
+            <primero>
+                <nombre>UAE Team Emirates XRG</nombre>
+            </primero>
+            <segundo>
+                <nombre>Decathlon CMA CGM Team</nombre>
+                <diferencia>+06:20</diferencia>
+            </segundo>
+            <tercero>
+                <nombre>Team Visma | Lease a Bike</nombre>
+                <diferencia>+10:26</diferencia>
+            </tercero>
+        </clasificacionEquipos>
+ 
+    </resultados>
+
+    <recorrido>
+ 
+        <salida>
+            <coordenadas>
+                <longitudGeo unidad="grados decimales">0.791409</longitudGeo>
+                <latitudGeo unidad="grados decimales">41.121371</latitudGeo>
+                <altitud unidad="m">264.490782</altitud>
+            </coordenadas>
+        </salida>
+ 
+        <meta>
+            <coordenadas>
+                <longitudGeo unidad="grados decimales">0.499001</longitudGeo>
+                <latitudGeo unidad="grados decimales">40.824104</latitudGeo>
+                <altitud unidad="m">19.258284</altitud>
+            </coordenadas>
+        </meta>
+ 
+        <hitos>
+            <puertoMontana categoria="tercera">
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.429583</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.943024</latitudGeo>
+                    <altitud unidad="m">382</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">148.4</distanciaSalida>
+            </puertoMontana>
+ 
+            
+            <sprint tipo="bonificado">
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.511080</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.906832</latitudGeo>
+                    <altitud unidad="m">12.603012</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">114.7</distanciaSalida>
+            </sprint>
+        </hitos>
+ 
+        <puntosAnonimos>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.753574</longitudGeo>
+                    <latitudGeo unidad="grados decimales">41.101269</latitudGeo>
+                    <altitud unidad="m">216.20</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">5.585</distanciaSalida>
+            </puntoAnonimo>
+                
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.698011</longitudGeo>
+                    <latitudGeo unidad="grados decimales">41.113012</latitudGeo>
+                    <altitud unidad="m">77.50</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">11.112</distanciaSalida>
+            </puntoAnonimo>
+        
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.652293</longitudGeo>
+                    <latitudGeo unidad="grados decimales">41.094171</latitudGeo>
+                    <altitud unidad="m">31.10</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">16.758</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.656965</longitudGeo>
+                    <latitudGeo unidad="grados decimales">41.048370</latitudGeo>
+                    <altitud unidad="m">40.77</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">22.344</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.604121</longitudGeo>
+                    <latitudGeo unidad="grados decimales">41.026114</latitudGeo>
+                    <altitud unidad="m">33.02</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">27.977</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.624547</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.989926</latitudGeo>
+                    <altitud unidad="m">149.50</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">33.530</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.648222</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.945247</latitudGeo>
+                    <altitud unidad="m">185.31</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">39.111</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.671166</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.899301</latitudGeo>
+                    <altitud unidad="m">241.80</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">44.721</distanciaSalida>
+            </puntoAnonimo>
+
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.713210</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.876345</latitudGeo>
+                    <altitud unidad="m">143.41</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">50.309</distanciaSalida>
+            </puntoAnonimo>
+        
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.709928</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.833451</latitudGeo>
+                    <altitud unidad="m">56.41</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">55.779</distanciaSalida>
+            </puntoAnonimo>
+        
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.694693</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.794275</latitudGeo>
+                    <altitud unidad="m">-0.90</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">61.454</distanciaSalida>
+            </puntoAnonimo>
+        
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.707755</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.750270</latitudGeo>
+                    <altitud unidad="m">-0.58</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">67.064</distanciaSalida>
+            </puntoAnonimo>
+        
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.716121</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.711142</latitudGeo>
+                    <altitud unidad="m">0.36</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">72.643</distanciaSalida>
+            </puntoAnonimo>
+         
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.660301</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.710351</latitudGeo>
+                    <altitud unidad="m">0.18</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">77.785</distanciaSalida>
+            </puntoAnonimo>
+          
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.591593</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.707330</latitudGeo>
+                    <altitud unidad="m">2.83</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">83.846</distanciaSalida>
+            </puntoAnonimo>
+          
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.565822</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.738861</latitudGeo>
+                    <altitud unidad="m">2.37</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">89.386</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.523716</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.775204</latitudGeo>
+                    <altitud unidad="m">2.63</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">95.004</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.510390</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.804400</latitudGeo>
+                    <altitud unidad="m">6.27</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">100.504</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.526060</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.842976</latitudGeo>
+                    <altitud unidad="m">7.18</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">106.223</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.506262</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.887026</latitudGeo>
+                    <altitud unidad="m">8.20</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">111.654</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.505263</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.922075</latitudGeo>
+                    <altitud unidad="m">41.99</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">117.366</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.502120</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.950515</latitudGeo>
+                    <altitud unidad="m">90.79</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">122.970</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.520983</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.982112</latitudGeo>
+                    <altitud unidad="m">17.27</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">128.559</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.494725</longitudGeo>
+                    <latitudGeo unidad="grados decimales">41.011187</latitudGeo>
+                    <altitud unidad="m">212.10</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">134.274</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.454656</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.986369</latitudGeo>
+                    <altitud unidad="m">144.96</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">139.731</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.450874</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.948092</latitudGeo>
+                    <altitud unidad="m">188.85</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">145.319</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.408908</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.928827</latitudGeo>
+                    <altitud unidad="m">246.35</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">150.924</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.460598</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.922479</latitudGeo>
+                    <altitud unidad="m">141.80</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">156.514</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.488554</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.895430</latitudGeo>
+                    <altitud unidad="m">13.14</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">162.076</distanciaSalida>
+            </puntoAnonimo>
+            
+            <puntoAnonimo>
+                <coordenadas>
+                    <longitudGeo unidad="grados decimales">0.511634</longitudGeo>
+                    <latitudGeo unidad="grados decimales">40.850241</latitudGeo>
+                    <altitud unidad="m">11.40</altitud>
+                </coordenadas>
+                <distanciaSalida unidad="km">167.706</distanciaSalida>
+            </puntoAnonimo>
+        
+        </puntosAnonimos>
+ 
+    </recorrido>
+
+    <referencias>
+        <referencia url="https://www.lavuelta.es/es/etapa-5">Página Oficial de la Etapa</referencia>
+        <referencia url="https://es.wikipedia.org/wiki/Falset">Wikipedia - Falset (Salida)</referencia>
+        <referencia url="https://es.wikipedia.org/wiki/Roquetas">Wikipedia - Roquetas (Meta)</referencia>
+    </referencias>
+
+    <galerias>
+        
+        <galeriaFotos>
+            <foto archivo="../multimedia/salida.jpg" descripcion="Salida de la etapa"/>
+            <foto archivo="../multimedia/meta.jpg" descripcion="Llegada de la etapa"/>
+        </galeriaFotos>
+ 
+        
+        <galeriaVideos>
+            <video archivo="../multimedia/resumen.mp4" descripcion="Resumen Oficial de la Etapa"/>
+        </galeriaVideos>
+ 
+        
+        <galeriaAudios>
+            <audio archivo="../multimedia/podcast.mp3" descripcion="SER Podcast - La Vuelta 2026 | Etapa 5. Costa Daurada - Roquetes "/>
+        </galeriaAudios>
+ 
+    </galerias>
+
+</etapa>

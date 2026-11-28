@@ -1,0 +1,103 @@
+<!ELEMENT etapa (infoEtapa, resultados, recorrido, referencias, galerias)>
+<!ELEMENT infoEtapa (nombre, numero, longitud, fecha, tiempoGanador,
+                      velocidadMedia, desnivel, origen, destino, tipoEtapa)>
+
+<!ELEMENT nombre (#PCDATA)>
+
+<!ELEMENT numero (#PCDATA)>
+
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud
+    unidad CDATA #FIXED "km">
+
+<!ELEMENT fecha (#PCDATA)>
+
+<!ELEMENT tiempoGanador (#PCDATA)>
+
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ATTLIST velocidadMedia
+    unidad CDATA #FIXED "km/h">
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel
+    unidad CDATA #FIXED "m">
+
+<!ELEMENT origen (#PCDATA)>
+
+<!ELEMENT destino (#PCDATA)>
+<!ELEMENT tipoEtapa EMPTY>
+<!ATTLIST tipoEtapa
+    valor (llana | montana | media_montana | crono_individual | crono_equipos) #REQUIRED>
+
+<!ELEMENT resultados (clasificacionEtapa, clasificacionGeneral, clasificacionEquipos)>
+
+<!ELEMENT clasificacionEtapa (primero, segundo, tercero)>
+<!ELEMENT clasificacionGeneral (primero, segundo, tercero)>
+<!ELEMENT clasificacionEquipos (primero, segundo, tercero)>
+
+<!ELEMENT primero (nombre)>
+<!ELEMENT segundo (nombre, diferencia)>
+<!ELEMENT tercero (nombre, diferencia)>
+<!ELEMENT diferencia (#PCDATA)>
+
+<!ELEMENT recorrido (salida, meta, hitos, puntosAnonimos)>
+
+<!ELEMENT salida (coordenadas)>
+<!ELEMENT meta (coordenadas)>
+
+<!ELEMENT coordenadas (longitudGeo, latitudGeo, altitud)>
+
+<!ELEMENT longitudGeo (#PCDATA)>
+<!ATTLIST longitudGeo
+    unidad CDATA #FIXED "grados decimales">
+
+<!ELEMENT latitudGeo (#PCDATA)>
+<!ATTLIST latitudGeo
+    unidad CDATA #FIXED "grados decimales">
+
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud
+    unidad CDATA #FIXED "m">
+
+    <!ELEMENT hitos (puertoMontana | sprint)+>
+
+<!ELEMENT puertoMontana (coordenadas, distanciaSalida)>
+<!ATTLIST puertoMontana
+    categoria (primera | segunda | tercera | especial | bonificado) #REQUIRED>
+
+<!ELEMENT sprint (coordenadas, distanciaSalida)>
+<!ATTLIST sprint
+    tipo (intermedio | bonificado) #REQUIRED>
+
+<!ELEMENT distanciaSalida (#PCDATA)>
+<!ATTLIST distanciaSalida
+    unidad CDATA #FIXED "km">
+
+    <!ELEMENT puntosAnonimos (puntoAnonimo)*>
+<!ELEMENT puntoAnonimo (nombre?, coordenadas, distanciaSalida)>
+
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+<!ATTLIST referencia
+    url CDATA #IMPLIED>
+
+<!ELEMENT galerias (galeriaFotos, galeriaVideos, galeriaAudios)>
+
+<!ELEMENT galeriaFotos (foto+)>
+<!ELEMENT foto EMPTY>
+<!ATTLIST foto
+    archivo     CDATA #REQUIRED
+    descripcion CDATA #IMPLIED>
+
+<!ELEMENT galeriaVideos (video+)>
+<!ELEMENT video EMPTY>
+<!ATTLIST video
+    archivo     CDATA #REQUIRED
+    descripcion CDATA #IMPLIED>
+
+
+<!ELEMENT galeriaAudios (audio+)>
+<!ELEMENT audio EMPTY>
+<!ATTLIST audio
+    archivo     CDATA #REQUIRED
+    descripcion CDATA #IMPLIED>

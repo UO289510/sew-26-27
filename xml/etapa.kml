@@ -1,0 +1,321 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><Placemark><name>
+Salida
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.791409,41.121371,264.490782
+</coordinates></Point><Style><IconStyle><color>
+ff0000ff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.753574,41.101269,216.2
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.698011,41.113012,77.5
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.652293,41.094171,31.1
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.656965,41.04837,40.77
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.604121,41.026114,33.02
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.624547,40.989926,149.5
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.648222,40.945247,185.31
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.671166,40.899301,241.8
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.71321,40.876345,143.41
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.709928,40.833451,56.41
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.694693,40.794275,-0.9
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.707755,40.75027,-0.58
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.716121,40.711142,0.36
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.660301,40.710351,0.18
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.591593,40.70733,2.83
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.565822,40.738861,2.37
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.523716,40.775204,2.63
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.51039,40.8044,6.27
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.52606,40.842976,7.18
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.506262,40.887026,8.2
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.505263,40.922075,41.99
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.50212,40.950515,90.79
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.520983,40.982112,17.27
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.494725,41.011187,212.1
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.454656,40.986369,144.96
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.450874,40.948092,188.85
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.408908,40.928827,246.35
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.460598,40.922479,141.8
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.488554,40.89543,13.14
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Punto anonimo
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.511634,40.850241,11.4
+</coordinates></Point><Style><IconStyle><color>
+ff00ffff
+</color></IconStyle></Style></Placemark><Placemark><name>
+Puerto de montaña
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.429583,40.943024,382.0
+</coordinates></Point><Style><IconStyle><color>
+ff00ff00
+</color></IconStyle></Style></Placemark><Placemark><name>
+Sprint
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.51108,40.906832,12.603012
+</coordinates></Point><Style><IconStyle><color>
+ffff0000
+</color></IconStyle></Style></Placemark><Placemark><name>
+Meta
+</name><Point><altitudeMode>
+absolute
+</altitudeMode><coordinates>
+0.499001,40.824104,19.258284
+</coordinates></Point><Style><IconStyle><color>
+ff0000ff
+</color></IconStyle></Style></Placemark><name>
+Recorrido
+</name><Placemark><LineString><extrude>
+1
+</extrude><tessellation>
+1
+</tessellation><coordinates>
+0.791409,41.121371,264.490782
+0.753574,41.101269,216.2
+0.698011,41.113012,77.5
+0.652293,41.094171,31.1
+0.656965,41.04837,40.77
+0.604121,41.026114,33.02
+0.624547,40.989926,149.5
+0.648222,40.945247,185.31
+0.671166,40.899301,241.8
+0.71321,40.876345,143.41
+0.709928,40.833451,56.41
+0.694693,40.794275,-0.9
+0.707755,40.75027,-0.58
+0.716121,40.711142,0.36
+0.660301,40.710351,0.18
+0.591593,40.70733,2.83
+0.565822,40.738861,2.37
+0.523716,40.775204,2.63
+0.51039,40.8044,6.27
+0.52606,40.842976,7.18
+0.506262,40.887026,8.2
+0.51108,40.906832,12.603012
+0.505263,40.922075,41.99
+0.50212,40.950515,90.79
+0.520983,40.982112,17.27
+0.494725,41.011187,212.1
+0.454656,40.986369,144.96
+0.450874,40.948092,188.85
+0.429583,40.943024,382.0
+0.408908,40.928827,246.35
+0.460598,40.922479,141.8
+0.488554,40.89543,13.14
+0.511634,40.850241,11.4
+0.499001,40.824104,19.258284
+</coordinates><altitudeMode>
+absolute
+</altitudeMode></LineString><Style><LineStyle><color>
+#ff0000ff
+</color><width>
+5
+</width></LineStyle></Style></Placemark></Document></kml>
