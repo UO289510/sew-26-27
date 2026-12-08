@@ -1,6 +1,6 @@
 <?php 
 declare(strict_types=1);
-require_once '../LaVuelta2026/php/controladorClasificaciones.php';
+require_once '../php/controladorClasificaciones.php';
 
 $controlador = new ControladorClasificaciones();
 $contenidoMain = $controlador->obtenerContenidoMain();
@@ -31,17 +31,17 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 <body>
    <!-- contenido de clasificaciones.html  -->
         <header>
-        <h1><a href="../LaVuelta2026/index.html">La Vuelta 2026</a></h1>        
+        <h1><a href="index.html">La Vuelta 2026</a></h1>        
         <button type="button" aria-label="Abrir menu de navegación" aria-expanded="false">≡</button>
         <nav>
-            <a href="../LaVuelta2026/index.html" title="Inicio">Inicio</a>
-            <a href="../LaVuelta2026/ciclista.html" title="Ciclista">Ciclista</a>
-            <a href="../LaVuelta2026/equipo.html" title="Equipo">Equipo</a>
-            <a href="../LaVuelta2026/etapa.html" title="Etapa">Etapa</a>
-            <a href="../LaVuelta2026/meteorologia.html" title="Meteorologia">Meteorologia</a>
-            <a href="../LaVuelta2026/clasificaciones.php" aria-current="page" title="Clasificaciones">Clasificaciones</a>
-            <a href="../LaVuelta2026/juegos.html" title="Juegos">Juegos</a>
-            <a href="../LaVuelta2026/ayuda.html" title="Ayuda">Ayuda</a>
+            <a href="index.html" title="Inicio">Inicio</a>
+            <a href="ciclista.html" title="Ciclista">Ciclista</a>
+            <a href="equipo.html" title="Equipo">Equipo</a>
+            <a href="etapa.html" title="Etapa">Etapa</a>
+            <a href="meteorologia.html" title="Meteorologia">Meteorologia</a>
+            <a href="clasificaciones.php" aria-current="page" title="Clasificaciones">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos">Juegos</a>
+            <a href="ayuda.html" title="Ayuda">Ayuda</a>
         </nav>
     
     </header>
@@ -49,16 +49,16 @@ $contenidoMain = $controlador->obtenerContenidoMain();
     <!-- HERRAMIENTAS -->
     <div>
         <search aria-label="Buscador">
-            <label for="busqueda"><img src="../LaVuelta2026/multimedia/buscador.png" alt="icono lupa" /></label>
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
             <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
         </search>
     
-        <a href="php/admin.php" title="Admin"><img src="../LaVuelta2026/multimedia/admin.png" alt="icono admin" width="16" height="16">Admin</a>
+        <a href="php/admin.php" title="Admin"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16">Admin</a>
     </div>
 
     <nav aria-label="migas">
         <ol>
-            <li><a href="../LaVuelta2026/index.html"> Inicio </a></li>
+            <li><a href="index.html"> Inicio </a></li>
             <li> >> </li>
             <li> Ayuda </li>
         </ol>

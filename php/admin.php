@@ -31,7 +31,7 @@
 <body>
 
 <header>
-    <h1><a href="../LaVuelta2026/index.html">La Vuelta 2026</a></h1>        
+    <h1><a href="../index.html">La Vuelta 2026</a></h1>        
     <button type="button" aria-label="Abrir menu de navegación" aria-expanded="false">≡</button>
     <nav>
         <a href="../index.html" title="Inicio">Inicio</a>
@@ -47,7 +47,7 @@
 
 <nav aria-label="migas">
     <ol>
-        <li><a href="../LaVuelta2026/index.html"> Inicio </a></li>
+        <li><a href="../index.html"> Inicio </a></li>
         <li> >> </li>
         <li> Admin </li>
     </ol>
