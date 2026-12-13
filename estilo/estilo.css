@@ -72,11 +72,15 @@ header nav a:visited,
 footer a:visited,
 h1 a:visited {
     color:var(--color-blanco);
+    /* ADVERTENCIA: background-color se hereda de header --color-secundario*/
+    /* ADVERTENCIA: background-color se hereda de footer --color-secundario*/
+    /* ADVERTENCIA: background-color se hereda de header --color-secundario*/
 }
 
 /* Especificidad: 013 */
 header nav a[aria-current="page"] {
     color:var(--color-secundario);
+    /* ADVERTENCIA: background-color se hereda de header --color-secundario*/
 }
 
 /* Especificdad: 012,012 */

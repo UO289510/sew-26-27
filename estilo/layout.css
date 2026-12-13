@@ -129,12 +129,24 @@ main > div {
     height: 30em;
 }
 
+/* Especificidad: 001 */
+main {
+    min-width: 0;
+}
+
+/* Especificidad: 002 */
+main pre {
+    max-width: 100%;
+    overflow-x:auto;
+}
+
 @media (max-width: 1024px) {
 
     /* Especificidad: 002 */
     header > button {
         display: block;
         margin-bottom: 0.5em;
+        /** ADVERTENCIA: redifinicion de la propiedad display para el menu en tablets de su valor original display:none*/
     }
 
     /* Especificidad: 002 */
@@ -160,11 +172,6 @@ main > div {
     header,
     div:has(search) {
         flex-direction: column;
-    }
-
-    /*Especificidad: 002*/
-    header > nav {
-        align-self: stretch;
     }
 
     /*Especificidad: 003*/
@@ -203,7 +210,8 @@ main > div {
 
     /* Especificidad: 002 */
     section:has(article) {
-        grid-template-columns: 1fr; /* ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+        grid-template-columns: 1fr; 
+        /* ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
     }
 
     /* Especificidad: 002 */
