@@ -30,6 +30,10 @@ class Etapa {
         this.generarMultimedia();
         this.generarAltimetria();
         this.limpiarSelector();
+
+        var mapa = new CargadorKML();
+        mapa.leerArchivoKML();
+
     }
 
     actualizarTitulo() {
@@ -259,5 +263,3 @@ class CargadorKML {
 }
 
 const etapa = new Etapa();
-const kml = new CargadorKML();
-kml.leerArchivoKML();
