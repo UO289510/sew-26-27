@@ -29,16 +29,28 @@ body header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding-inline: 1em;
 }
 
 /* Especificidad: 003 */
 body > header + nav {
     grid-area: migas;
+    padding-inline: 1em;
+}
+
+/* Especificidad: 012*/
+nav[aria-label="migas"] > ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.9em;
+    padding-inline: 1em;
 }
 
 /* Especificidad: 002 */
 body main {
     grid-area: contenido;
+    padding-inline: 1em;
 }
 
 /* Especificidad: 002 */
@@ -48,6 +60,11 @@ body footer {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+}
+
+/* Especificidad: 012*/
+main > h2:first-child {
+    text-align: center;
 }
 
 /* Especificidad: 002 */
@@ -109,12 +126,14 @@ search {
     border: 0.1em solid var(--color-negro);
 }
 
+/* Especificidad: 002*/
 div:has(search) {
     grid-area: herramientas;
     display:flex;
     justify-self:end;
     align-items: center;
     gap: 1em;
+    padding-inline: 1em;
 }
 
 /* Especificidad: 002, 002 */
@@ -140,6 +159,14 @@ main pre {
     overflow-x:auto;
 }
 
+/* Especificidad: 003 */
+form > fieldset > button {
+    display: block;
+    margin: 1.5em auto 0;
+    padding: 0.5em 2em;
+    font-size: 1.3em;
+}
+
 @media (max-width: 1024px) {
 
     /* Especificidad: 002 */
@@ -160,6 +187,7 @@ main pre {
         display: flex;
         flex-direction: column;
         gap: 1em;
+        align-items: center;
     }
 
     /*Especificidad: 002*/

@@ -140,3 +140,13 @@ mark {
     background-color: var(--color-secundario);
     color: var(--color-negro);
 }
+
+/* Especificidad: 013*/
+nav[aria-label="migas"] > ol > li {
+    display:inline;
+}
+
+/* Especificidad: 023*/
+nav[aria-label="migas"] > ol > li:last-child {
+    font-weight: bold;
+}
